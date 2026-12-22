@@ -244,406 +244,106 @@
 
   <script>
     const itemsData = [
-      { text: "Me alegras el día ☀️", poem: "Basta ver tu sonrisa
-para que se me quite el cansancio;
-tú eres esa brisa bonita
-que siempre le da luz a mi espacio." },
-      { text: "Qué lindo quererte ✨", poem: "No me cuesta nada pensar en ti,
-al contrario, me llena el pecho;
-qué suerte tan grande sentir
-este cariño tan limpio y bien hecho." },
-      { text: "Tu luz me encanta 👑", poem: "No tienes que hacer nada raro
-para robarme la atención;
-tu forma de ser, tan clara,
-ya me conquista el corazón." },
-      { text: "Momentos contigo 🎈", poem: "Hasta una charla sin plan
-se vuelve mi parte favorita;
-contigo el tiempo se va
-como una canción bien bonita." },
-      { text: "Cariño de verdad 💫", poem: "Te quiero con calma y con ganas,
-sin fingir ni medir el momento;
-tú eres de esas cosas sanas
-que se quedan en mi pensamiento." },
-      { text: "Tu forma de ser 🎀", poem: "Me gusta cómo hablas, cómo miras,
-y esa dulzura que no se apaga;
-cada vez que tú respiras
-mi cariño se multiplica." },
-      { text: "Brillas sin querer 🌟", poem: "Hay estrellas que alumbran lejos
-y otras que abrazan al pasar;
-tú eres de esos reflejos
-que dan ganas de cuidar." },
-      { text: "Por ti, Mariangel 🥂", poem: "Hoy celebro tus quince años,
-pero también lo que eres por dentro;
-quiero desearte mil sueños
-y estar cerca en tu buen momento." },
-      { text: "Mirada que atrapa 👀", poem: "Cuando me miras de lado
-se me olvida lo que iba a decir;
-me gusta tanto estar a tu lado
-que solo me provoca sonreír." },
-      { text: "Siempre a tu favor 🧭", poem: "Si algún día dudas del camino,
-recuerda que aquí hay quien te apoya;
-te quiero ver bien, mi destino
-te quiere ver hecha una joya." },
-      { text: "Tu risa me cura 😄", poem: "Tu risa es como un abrazo
-que llega justo cuando hace falta;
-me saca de cualquier paso
-y me deja el ánimo en alto." },
-      { text: "Un deseo por ti 🌠", poem: "Si hoy pides algo al soplar,
-que sea todo lo que te haga bien;
-yo siempre voy a desear
-verte brillar al cien." },
-      { text: "Qué bien te ves 💃", poem: "Los quince te quedan preciosos,
-pero más lindo es tu corazón;
-tus gestos son tan hermosos
-que me dejan sin razón." },
-      { text: "Te pienso bonito 🎉", poem: "A veces me acuerdo de ti
-y me sale una sonrisa tonta;
-qué lindo es tenerte aquí
-en esta historia que me monta." },
-      { text: "Chispa que enamora ⚡", poem: "Tienes un toque especial
-que hace todo más divertido;
-me encanta lo natural
-que se siente estar contigo." },
-      { text: "Recuerdo dorado 🪙", poem: "Guardo cada detalle tuyo
-como un tesoro bien escondido;
-me da un bonito orgullo
-verte siempre a mi lado." },
-      { text: "Flor de mi jardín 🌸", poem: "Entre tantas cosas que pasan,
-tú eres la que más me importa;
-las horas contigo abrazan
-y la tristeza se acorta." },
-      { text: "Amor del bueno 💛", poem: "Te quiero sin apuro y sin ruido,
-con un cariño que no se cansa;
-contigo me siento querido
-y me sobra la esperanza." },
-      { text: "Empieza lo mejor 📖", poem: "Este nuevo año es tu lienzo,
-píntalo de risa y de paz;
-que yo aquí te acompaño y pienso
-que vas a llegar muy atrás... digo, más." },
-      { text: "Mi órbita favorita 🎶", poem: "Si este cielo gira por alguien,
-sin duda es por ti, Mariangel;
-me encanta cómo se sale
-lo lindo que eres en mi piel." },
-      { text: "Hablar contigo 💬", poem: "Podría quedarme horas oyendo
-todo lo que quieres contar;
-cada palabra que voy viendo
-me hace quererte más." },
-      { text: "Tarde tranquila ☕", poem: "Me gusta la paz que me das
-cuando el día viene pesado;
-qué bien que existas y estés
-tan cerquita de mi lado." },
-      { text: "Tus ocurrencias 😜", poem: "Tus bromas me desarman siempre,
-me hacen reír sin aviso;
-me encanta tenerte presente
-como mi mejor permiso." },
-      { text: "Sincera y dulce 🤝", poem: "Me gusta lo real que eres,
-sin máscaras ni complicaciones;
-por eso te quiero y crees
-en mis mejores intenciones." },
-      { text: "Sol de mi mañana ☀️", poem: "Ojalá tus días tengan siempre
-un rayo de sol que te abrace;
-que te traten tiernamente
-y nada te amenace." },
-      { text: "Hecho con cariño 🎁", poem: "Armé este espacio pensando en ti,
-porque te mereces algo distinto;
-quiero que sepas que aquí
-te tengo en mi mejor instinto." },
-      { text: "Paso a paso 👟", poem: "Vas creciendo tan bonito
-que da gusto verte avanzar;
-me alegra cada poquito
-que logras alcanzar." },
-      { text: "Nuestra canción 🎧", poem: "Hay melodías que me recuerdan
-tu risa y tu forma de hablar;
-son cositas que se quedan
-para nunca olvidar." },
-      { text: "Paz a tu lado 🕊️", poem: "Contigo todo se acomoda,
-como si el mundo hiciera pausa;
-me encanta esta moda
-de quererte sin más causa." },
-      { text: "Foto en mi mente 📸", poem: "Me quedo con tus gestos lindos,
-esos que haces sin darte cuenta;
-me hacen los días más lindos
-y el alma más contenta." },
-      { text: "Lista y encantadora 🧠", poem: "Me gusta cómo piensas y sientes,
-tienes cabeza y tienes alma;
-por eso eres tan diferente
-y me regalas tanta calma." },
-      { text: "Risa contagiosa 😂", poem: "Cuando te ríes de verdad
-me contagias la alegría;
-qué linda complicidad
-me das cada día." },
-      { text: "Siempre me sumas 💡", poem: "Sin intentarlo me enseñas
-a mirar las cosas mejor;
-qué bonito que me des
-tanto cariño y color." },
-      { text: "Noche mágica 🌃", poem: "Que esta noche te guarde
-las risas más sinceras;
-que nunca se haga tarde
-para lo que esperas." },
-      { text: "Qué suerte encontrarte 🍀", poem: "De todas las vueltas que da la vida,
-cruzarte fue un buen regalo;
-no hay forma de que lo olvide,
-me encanta este espacio." },
-      { text: "Latido bonito 💓", poem: "Me gusta el cariño que siento
-cuando pienso en tu nombre;
-es un lindo sentimiento
-que me hace ser mejor hombre." },
-      { text: "Me gusta verte bien 🍬", poem: "Saber que estás tranquila y feliz
-es de lo que más me alegra;
-que la vida te sonría
-y el bien siempre te siga." },
-      { text: "Cielo despejado 🌤️", poem: "Que se vayan las preocupaciones
-y solo te quede lo bueno;
-que te lleguen bendiciones
-y un cielo bien sereno." },
-      { text: "Aire fresco 🍃", poem: "Saludar tu nombre me cambia
-el ánimo en un segundo;
-tu cariño me acompaña
-como lo mejor del mundo." },
-      { text: "Abrigo suave ☕", poem: "Hay personas que se sienten
-como un café bien calientito;
-así me siento presente
-cuando te tengo un poquito." },
-      { text: "Risas que quedan 🎈", poem: "Que nunca te falten motivos
-para reír hasta que duela;
-que tus sueños sigan vivos
-y tu luz siempre vuele." },
-      { text: "Fuerte y tierna 💪", poem: "Me encanta esa mezcla tuya
-de dulzura y valentía;
-qué lindo ver que eres suya,
-que eres pura poesía." },
-      { text: "Trato de oro 👋", poem: "Tratas tan lindo a la gente
-que es imposible no quererte;
-yo te llevo en la mente
-con un cariño fuerte." },
-      { text: "Nuestro secreto 🤫", poem: "A veces me guardo lo mucho
-que me gusta cómo eres;
-pero hoy sí te lo escucho
-decir: vales y quieres." },
-      { text: "Atardecer dorado 🌇", poem: "Me gusta el brillo de tu tarde
-cuando todo está en calma;
-que nada nunca te guarde
-una sombra en el alma." },
-      { text: "Buen camino 🗺️", poem: "Que cada paso que des
-te acerque a tus metas;
-que siempre tengas después
-las respuestas completas." },
-      { text: "Paciencia linda ⏳", poem: "Sabes esperar lo que vale
-y eso habla muy bien de ti;
-qué lindo ver que te sale
-tan bonito ser así." },
-      { text: "Ganas de volar 🔥", poem: "Que estos quince te den alas
-para cumplir lo que sueñas;
-que la vida te regale
-cosas lindas y buenas." },
-      { text: "Todo es mejor contigo 😎", poem: "Los planes simples se vuelven
-especiales si estás tú;
-los días grises se envuelven
-en tu luz." },
-      { text: "Tu voz me calma 🎙️", poem: "Escucharte me da descanso,
-me baja el ruido de adentro;
-me gusta este remanso
-de tenerte en mi centro." },
-      { text: "Abrazo pendiente 🫂", poem: "De esos abrazos largos
-que dicen todo sin hablar;
-que borran los amargos
-y invitan a quedarse." },
-      { text: "Detalles que guardo 📝", poem: "Me acuerdo de cosas pequeñas
-que dijiste algún día;
-y todavía me llenan
-de ternura y alegría." },
-      { text: "Puertas abiertas 🛤️", poem: "Que se abran las oportunidades
-que mereces de verdad;
-que crezcan tus bondades
-y tu felicidad." },
-      { text: "Ánimo bonito 🌈", poem: "Incluso en días cansados
-tienes un encanto único;
-me gusta estar a tu lado
-con este cariño público." },
-      { text: "Cine y risas 🎬", poem: "Me encanta imaginar
-charlas largas y películas;
-contigo da ganas de estar
-en las cosas más lindas." },
-      { text: "Sorpresas buenas 🎊", poem: "Que este año te sorprenda
-con noticias que te alegren;
-que cada cosa que emprendas
-te dé lo que esperen." },
-      { text: "Mirada sincera 👁️", poem: "Se nota lo transparente
-que es tu corazón;
-por eso te quiero siempre
-con tanta ilusión." },
-      { text: "Dulce descanso 🌙", poem: "Que hoy duermas tranquila,
-con el alma bien contenta;
-que tu vida siga
-tan linda y atenta." },
-      { text: "Huella bonita 🦋", poem: "Dejas marcas tan suaves
-que da gusto recordarte;
-con esa dulzura que sabes
-regalar en cada parte." },
-      { text: "Música y cariño 🎸", poem: "Si pudiera ponerle ritmo
-a lo que me haces sentir,
-sería un verso mismo
-que me hace sonreír." },
-      { text: "Te mereces todo 🎀", poem: "Que te cuiden, que te escuchen,
-que te valoren de verdad;
-que las cosas que busques
-te den felicidad." },
-      { text: "Un mensaje tuyo 🔊", poem: "Basta un hola en la pantalla
-para cambiarme la tarde;
-qué linda es esa batalla
-de querer cuidarte." },
-      { text: "Fiesta en el alma 🎇", poem: "Hoy hay motivos de sobra
-para celebrarte a ti;
-ningún cariño sobra
-cuando te tengo aquí." },
-      { text: "Te llevo presente 🧩", poem: "Ojalá este detalle te recuerde
-lo mucho que me importas;
-que el cariño no se pierda
-ni en las distancias cortas." },
-      { text: "Dulce como tú 🍰", poem: "Que nunca te falte un detalle
-que te saque una sonrisa;
-que nada te calle
-ni te quite la brisa." },
-      { text: "Quince que brillan ⭐", poem: "Entras a los quince con gracia,
-con luz y con ternura;
-me encanta esa eficacia
-de tener tanta dulzura." },
-      { text: "Qué bien coincidimos 🥂", poem: "Qué bonito cuando el tiempo
-nos deja compartir;
-me gusta este momento
-que me hace feliz." },
-      { text: "Luz en mi celular 📱", poem: "Cuando aparece tu nombre
-se me alegra el ratito;
-qué lindo que me asombre
-tu cariño tan bonito." },
-      { text: "Libre y feliz 🕊️", poem: "Que nada te apague las ganas
-de soñar en grande;
-que te abracen las mañanas
-con un bien que se agrande." },
-      { text: "Siempre para ti 🛡️", poem: "Si algún día necesitas
-un apoyo de verdad,
-aquí tienes mis manitas
-y mi buena voluntad." },
-      { text: "Risas sin fin 🎮", poem: "Hasta jugando o peleando
-le pones tanta gracia;
-que yo sigo mirando
-tu linda eficacia." },
-      { text: "Luz que no se va 🕯️", poem: "No es un brillo pasajero,
-es un cariño constante;
-me gusta lo verdadero
-de cada instante." },
-      { text: "Año con impulso 🚀", poem: "Este año viene cargado
-de cosas buenas para ti;
-me encanta ver a tu lado
-tanto por vivir." },
-      { text: "Tu historia es linda 📚", poem: "Vas escribiendo capítulos
-llenos de aprendizaje;
-con tus propios títulos
-y un gran coraje." },
-      { text: "Caminar contigo 🚶‍♀️", poem: "Ir a tu lado haría
-que cualquier tramo sea corto;
-qué lindo sería
-compartir un poco más." },
-      { text: "Me llegas al alma ✨", poem: "Tienes algo muy tuyo
-que me toca por dentro;
-me da un bonito orgullo
-quererte en mi centro." },
-      { text: "Pide con fe 🕯️", poem: "Pide salud, risas y amor,
-y todo lo que te haga bien;
-que Dios te dé lo mejor
-hoy y también." },
-      { text: "Reírnos juntos 🤝", poem: "Lo mejor de un buen chiste
-es compartirlo contigo;
-qué lindo que exististe
-para ser mi abrigo." },
-      { text: "Noches suaves 🌙", poem: "Que descanses muy bonito,
-que los sueños te acompañen;
-que te cuide un angelito
-y los miedos no te dañen." },
-      { text: "Todo vuelve bien 🌾", poem: "Lo bueno que das al mundo
-te regresa multiplicado;
-me alegra en cada segundo
-ver lo bien que has llegado." },
-      { text: "Antojos lindos 🍦", poem: "Que nunca te falte un dulce
-ni un plan que te encante;
-que la vida te impulse
-hacia adelante." },
-      { text: "Hermosa al natural 🌿", poem: "No necesitas adornos
-para verte espectacular;
-tu risa borra trastornos
-y es lo más especial." },
-      { text: "Brindo por tu vida 🍾", poem: "Por tus quince que empiezan,
-por lo lindo que eres tú;
-por las cosas que comienzan
-y llenan de luz." },
-      { text: "Nunca pierdas tu magia ⚡", poem: "Sigue siendo así de dulce,
-tan auténtica y tan tú;
-que el cariño siempre pulse
-con esa luz." },
-      { text: "Hasta en días grises 🌧️", poem: "Si algún día llueve afuera,
-tú sabes traer el sol;
-me gusta tu manera
-de dar calor." },
-      { text: "Página nueva 🎞️", poem: "Hoy empieza otra hoja
-en tu historia tan bonita;
-que la alegría no afloja
-y el bien se queda cerquita." },
-      { text: "Estrella cerquita 🌟", poem: "Brillas sin hacer ruido,
-con una ternura fina;
-me encanta haberte tenido
-en esta esquina." },
-      { text: "Siempre con rumbo 🧭", poem: "Que nunca te falte guía
-ni gente que te quiera;
-que te alcance la alegría
-la vida entera." },
-      { text: "Te escucharía siempre 🗣️", poem: "Podría quedarme un rato más
-oyendo tus historias;
-qué lindo lugar ocupas
-en mis memorias." },
-      { text: "Cariño que se queda 💛", poem: "Sin exagerar ni mentir,
-te quiero con el corazón;
-me encanta compartir
-esta linda ilusión." },
-      { text: "Respira y disfruta 🧘‍♀️", poem: "Hoy te toca solo gozar,
-sin prisas ni pendientes;
-qué lindo es mirar
-tus días tanrientes." },
-      { text: "Tu risa me salva 😄", poem: "Un chiste tuyo me cambia
-el día por completo;
-qué lindo que me acompañes
-con ese afecto." },
-      { text: "Deseos en el aire 💫", poem: "Que cada estrella que veas
-te traiga algo bonito;
-que cumplas lo que deseas
-poco a poquito." },
-      { text: "Comienzo hermoso 🎈", poem: "Quince años es apenas
-el inicio de algo grande;
-que se vayan las penas
-y tu luz se expanda." },
-      { text: "Bien rodeada 🫂", poem: "Que te abracen siempre
-los que te quieren bien;
-una gente diferente
-que te sume al cien." },
-      { text: "Luz de verdad ✨", poem: "Sigue siendo así de linda,
-con ese humor tan tuyo;
-me encanta tu vida
-y me da orgullo." },
-      { text: "Cierre de ensueño 👑", poem: "Que este cumpleaños quede
-en tu memoria guardado;
-que todo lo que pueda
-te tenga enamorado... de vivir." },
-      { text: "Vas a llegar lejos 🛤️", poem: "No hay meta que te quede grande
-con esa fuerza que tienes;
-que el bien siempre se agrande
-en tus sienes." },
-      { text: "Gracias por existir 🎂", poem: "Por tu risa, por tu charla,
-por este día tan tuyo;
-me encanta acompañarla
-con mucho orgullo." },
-      { text: "Mariangel, te quiero 🎉", poem: "Cien luces en pantalla
-para alguien muy especial;
-que tu risa nunca calla
-y te siga yendo genial." }
+      { text: "Me alegras el día ☀️", poem: "Basta ver tu sonrisa\npara que se me quite el cansancio;\ntú eres esa brisa bonita\nque siempre le da luz a mi espacio." },
+      { text: "Qué lindo quererte ✨", poem: "No me cuesta nada pensar en ti,\nal contrario, me llena el pecho;\nqué suerte tan grande sentir\neste cariño tan limpio y bien hecho." },
+      { text: "Tu luz me encanta 👑", poem: "No tienes que hacer nada raro\npara robarme la atención;\ntu forma de ser, tan clara,\nya me conquista el corazón." },
+      { text: "Momentos contigo 🎈", poem: "Hasta una charla sin plan\nse vuelve mi parte favorita;\ncontigo el tiempo se va\ncomo una canción bien bonita." },
+      { text: "Cariño de verdad 💫", poem: "Te quiero con calma y con ganas,\nsin fingir ni medir el momento;\ntú eres de esas cosas sanas\nque se quedan en mi pensamiento." },
+      { text: "Tu forma de ser 🎀", poem: "Me gusta cómo hablas, cómo miras,\ny esa dulzura que no se apaga;\ncada vez que tú respiras\nmi cariño se multiplica." },
+      { text: "Brillas sin querer 🌟", poem: "Hay estrellas que alumbran lejos\ny otras que abrazan al pasar;\ntú eres de esos reflejos\nque dan ganas de cuidar." },
+      { text: "Por ti, Mariangel 🥂", poem: "Hoy celebro tus quince años,\npero también lo que eres por dentro;\nquiero desearte mil sueños\ny estar cerca en tu buen momento." },
+      { text: "Mirada que atrapa 👀", poem: "Cuando me miras de lado\nse me olvida lo que iba a decir;\nme gusta tanto estar a tu lado\nque solo me provoca sonreír." },
+      { text: "Siempre a tu favor 🧭", poem: "Si algún día dudas del camino,\nrecuerda que aquí hay quien te apoya;\nte quiero ver bien, mi destino\nte quiere ver hecha una joya." },
+      { text: "Tu risa me cura 😄", poem: "Tu risa es como un abrazo\nque llega justo cuando hace falta;\nme saca de cualquier paso\ny me deja el ánimo en alto." },
+      { text: "Un deseo por ti 🌠", poem: "Si hoy pides algo al soplar,\nque sea todo lo que te haga bien;\nyo siempre voy a desear\nverte brillar al cien." },
+      { text: "Qué bien te ves 💃", poem: "Los quince te quedan preciosos,\npero más lindo es tu corazón;\ntus gestos son tan hermosos\nque me dejan sin razón." },
+      { text: "Te pienso bonito 🎉", poem: "A veces me acuerdo de ti\ny me sale una sonrisa tonta;\nqué lindo es tenerte aquí\nen esta historia que me monta." },
+      { text: "Chispa que enamora ⚡", poem: "Tienes un toque especial\nque hace todo más divertido;\nme encanta lo natural\nque se siente estar contigo." },
+      { text: "Recuerdo dorado 🪙", poem: "Guardo cada detalle tuyo\ncomo un tesoro bien escondido;\nme da un bonito orgullo\nverte siempre a mi lado." },
+      { text: "Flor de mi jardín 🌸", poem: "Entre tantas cosas que pasan,\ntú eres la que más me importa;\nlas horas contigo abrazan\ny la tristeza se acorta." },
+      { text: "Amor del bueno 💛", poem: "Te quiero sin apuro y sin ruido,\ncon un cariño que no se cansa;\ncontigo me siento querido\ny me sobra la esperanza." },
+      { text: "Empieza lo mejor 📖", poem: "Este nuevo año es tu lienzo,\npíntalo de risa y de paz;\nque yo aquí te acompaño y pienso\nque vas a llegar muy atrás... digo, más." },
+      { text: "Mi órbita favorita 🎶", poem: "Si este cielo gira por alguien,\nsin duda es por ti, Mariangel;\nme encanta cómo se sale\nlo lindo que eres en mi piel." },
+      { text: "Hablar contigo 💬", poem: "Podría quedarme horas oyendo\ntodo lo que quieres contar;\ncada palabra que voy viendo\nme hace quererte más." },
+      { text: "Tarde tranquila ☕", poem: "Me gusta la paz que me das\ncuando el día viene pesado;\nqué bien que existas y estés\ntan cerquita de mi lado." },
+      { text: "Tus ocurrencias 😜", poem: "Tus bromas me desarman siempre,\nme hacen reír sin aviso;\nme encanta tenerte presente\ncomo mi mejor permiso." },
+      { text: "Sincera y dulce 🤝", poem: "Me gusta lo real que eres,\nsin máscaras ni complicaciones;\npor eso te quiero y crees\nen mis mejores intenciones." },
+      { text: "Sol de mi mañana ☀️", poem: "Ojalá tus días tengan siempre\nun rayo de sol que te abrace;\nque te traten tiernamente\ny nada te amenace." },
+      { text: "Hecho con cariño 🎁", poem: "Armé este espacio pensando en ti,\nporque te mereces algo distinto;\nquiero que sepas que aquí\nte tengo en mi mejor instinto." },
+      { text: "Paso a paso 👟", poem: "Vas creciendo tan bonito\nque da gusto verte avanzar;\nme alegra cada poquito\nque logras alcanzar." },
+      { text: "Nuestra canción 🎧", poem: "Hay melodías que me recuerdan\ntu risa y tu forma de hablar;\nson cositas que se quedan\npara nunca olvidar." },
+      { text: "Paz a tu lado 🕊️", poem: "Contigo todo se acomoda,\ncomo si el mundo hiciera pausa;\nme encanta esta moda\nde quererte sin más causa." },
+      { text: "Foto en mi mente 📸", poem: "Me quedo con tus gestos lindos,\nesos que haces sin darte cuenta;\nme hacen los días más lindos\ny el alma más contenta." },
+      { text: "Lista y encantadora 🧠", poem: "Me gusta cómo piensas y sientes,\ntienes cabeza y tienes alma;\npor eso eres tan diferente\ny me regalas tanta calma." },
+      { text: "Risa contagiosa 😂", poem: "Cuando te ríes de verdad\nme contagias la alegría;\nqué linda complicidad\nme das cada día." },
+      { text: "Siempre me sumas 💡", poem: "Sin intentarlo me enseñas\na mirar las cosas mejor;\nqué bonito que me des\ntanto cariño y color." },
+      { text: "Noche mágica 🌃", poem: "Que esta noche te guarde\nlas risas más sinceras;\nque nunca se haga tarde\npara lo que esperas." },
+      { text: "Qué suerte encontrarte 🍀", poem: "De todas las vueltas que da la vida,\ncruzarte fue un buen regalo;\nno hay forma de que lo olvide,\nme encanta este espacio." },
+      { text: "Latido bonito 💓", poem: "Me gusta el cariño que siento\ncuando pienso en tu nombre;\nes un lindo sentimiento\nque me hace ser mejor hombre." },
+      { text: "Me gusta verte bien 🍬", poem: "Saber que estás tranquila y feliz\nes de lo que más me alegra;\nque la vida te sonría\ny el bien siempre te siga." },
+      { text: "Cielo despejado 🌤️", poem: "Que se vayan las preocupaciones\ny solo te quede lo bueno;\nque te lleguen bendiciones\ny un cielo bien sereno." },
+      { text: "Aire fresco 🍃", poem: "Saludar tu nombre me cambia\nel ánimo en un segundo;\ntu cariño me acompaña\ncomo lo mejor del mundo." },
+      { text: "Abrigo suave ☕", poem: "Hay personas que se sienten\ncomo un café bien calientito;\nasí me siento presente\ncuando te tengo un poquito." },
+      { text: "Risas que quedan 🎈", poem: "Que nunca te falten motivos\npara reír hasta que duela;\nque tus sueños sigan vivos\ny tu luz siempre vuele." },
+      { text: "Fuerte y tierna 💪", poem: "Me encanta esa mezcla tuya\nde dulzura y valentía;\nqué lindo ver que eres suya,\nque eres pura poesía." },
+      { text: "Trato de oro 👋", poem: "Tratas tan lindo a la gente\nque es imposible no quererte;\nyo te llevo en la mente\ncon un cariño fuerte." },
+      { text: "Nuestro secreto 🤫", poem: "A veces me guardo lo mucho\nque me gusta cómo eres;\npero hoy sí te lo escucho\ndecir: vales y quieres." },
+      { text: "Atardecer dorado 🌇", poem: "Me gusta el brillo de tu tarde\ncuando todo está en calma;\nque nada nunca te guarde\nuna sombra en el alma." },
+      { text: "Buen camino 🗺️", poem: "Que cada paso que des\nte acerque a tus metas;\nque siempre tengas después\nlas respuestas completas." },
+      { text: "Paciencia linda ⏳", poem: "Sabes esperar lo que vale\ny eso habla muy bien de ti;\nqué lindo ver que te sale\ntan bonito ser así." },
+      { text: "Ganas de volar 🔥", poem: "Que estos quince te den alas\npara cumplir lo que sueñas;\nque la vida te regale\ncosas lindas y buenas." },
+      { text: "Todo es mejor contigo 😎", poem: "Los planes simples se vuelven\nespeciales si estás tú;\nlos días grises se envuelven\nen tu luz." },
+      { text: "Tu voz me calma 🎙️", poem: "Escucharte me da descanso,\nme baja el ruido de adentro;\nme gusta este remanso\nde tenerte en mi centro." },
+      { text: "Abrazo pendiente 🫂", poem: "De esos abrazos largos\nque dicen todo sin hablar;\nque borran los amargos\ny invitan a quedarse." },
+      { text: "Detalles que guardo 📝", poem: "Me acuerdo de cosas pequeñas\nque dijiste algún día;\ny todavía me llenan\nde ternura y alegría." },
+      { text: "Puertas abiertas 🛤️", poem: "Que se abran las oportunidades\nque mereces de verdad;\nque crezcan tus bondades\ny tu felicidad." },
+      { text: "Ánimo bonito 🌈", poem: "Incluso en días cansados\ntienes un encanto único;\nme gusta estar a tu lado\ncon este cariño público." },
+      { text: "Cine y risas 🎬", poem: "Me encanta imaginar\ncharlas largas y películas;\ncontigo da ganas de estar\nen las cosas más lindas." },
+      { text: "Sorpresas buenas 🎊", poem: "Que este año te sorprenda\ncon noticias que te alegren;\nque cada cosa que emprendas\nte dé lo que esperen." },
+      { text: "Mirada sincera 👁️", poem: "Se nota lo transparente\nque es tu corazón;\npor eso te quiero siempre\ncon tanta ilusión." },
+      { text: "Dulce descanso 🌙", poem: "Que hoy duermas tranquila,\ncon el alma bien contenta;\nque tu vida siga\ntan linda y atenta." },
+      { text: "Huella bonita 🦋", poem: "Dejas marcas tan suaves\nque da gusto recordarte;\ncon esa dulzura que sabes\nregalar en cada parte." },
+      { text: "Música y cariño 🎸", poem: "Si pudiera ponerle ritmo\na lo que me haces sentir,\nsería un verso mismo\nque me hace sonreír." },
+      { text: "Te mereces todo 🎀", poem: "Que te cuiden, que te escuchen,\nque te valoren de verdad;\nque las cosas que busques\nte den felicidad." },
+      { text: "Un mensaje tuyo 🔊", poem: "Basta un hola en la pantalla\npara cambiarme la tarde;\nqué linda es esa batalla\nde querer cuidarte." },
+      { text: "Fiesta en el alma 🎇", poem: "Hoy hay motivos de sobra\npara celebrarte a ti;\nningún cariño sobra\ncuando te tengo aquí." },
+      { text: "Te llevo presente 🧩", poem: "Ojalá este detalle te recuerde\nlo mucho que me importas;\nque el cariño no se pierda\nni en las distancias cortas." },
+      { text: "Dulce como tú 🍰", poem: "Que nunca te falte un detalle\nque te saque una sonrisa;\nque nada te calle\nni te quite la brisa." },
+      { text: "Quince que brillan ⭐", poem: "Entras a los quince con gracia,\ncon luz y con ternura;\nme encanta esa eficacia\nde tener tanta dulzura." },
+      { text: "Qué bien coincidimos 🥂", poem: "Qué bonito cuando el tiempo\nnos deja compartir;\nme gusta este momento\nque me hace feliz." },
+      { text: "Luz en mi celular 📱", poem: "Cuando aparece tu nombre\nse me alegra el ratito;\nqué lindo que me asombre\ntu cariño tan bonito." },
+      { text: "Libre y feliz 🕊️", poem: "Que nada te apague las ganas\nde soñar en grande;\nque te abracen las mañanas\ncon un bien que se agrande." },
+      { text: "Siempre para ti 🛡️", poem: "Si algún día necesitas\nun apoyo de verdad,\naquí tienes mis manitas\ny mi buena voluntad." },
+      { text: "Risas sin fin 🎮", poem: "Hasta jugando o peleando\nle pones tanta gracia;\nque yo sigo mirando\ntu linda eficacia." },
+      { text: "Luz que no se va 🕯️", poem: "No es un brillo pasajero,\nes un cariño constante;\nme gusta lo verdadero\nde cada instante." },
+      { text: "Año con impulso 🚀", poem: "Este año viene cargado\nde cosas buenas para ti;\nme encanta ver a tu lado\ntanto por vivir." },
+      { text: "Tu historia es linda 📚", poem: "Vas escribiendo capítulos\nllenos de aprendizaje;\ncon tus propios títulos\ny un gran coraje." },
+      { text: "Caminar contigo 🚶‍♀️", poem: "Ir a tu lado haría\nque cualquier tramo sea corto;\nqué lindo sería\ncompartir un poco más." },
+      { text: "Me llegas al alma ✨", poem: "Tienes algo muy tuyo\nque me toca por dentro;\nme da un bonito orgullo\nquererte en mi centro." },
+      { text: "Pide con fe 🕯️", poem: "Pide salud, risas y amor,\ny todo lo que te haga bien;\nque Dios te dé lo mejor\nhoy y también." },
+      { text: "Reírnos juntos 🤝", poem: "Lo mejor de un buen chiste\nes compartirlo contigo;\nqué lindo que exististe\npara ser mi abrigo." },
+      { text: "Noches suaves 🌙", poem: "Que descanses muy bonito,\nque los sueños te acompañen;\nque te cuide un angelito\ny los miedos no te dañen." },
+      { text: "Todo vuelve bien 🌾", poem: "Lo bueno que das al mundo\nte regresa multiplicado;\nme alegra en cada segundo\nver lo bien que has llegado." },
+      { text: "Antojos lindos 🍦", poem: "Que nunca te falte un dulce\nni un plan que te encante;\nque la vida te impulse\nhacia adelante." },
+      { text: "Hermosa al natural 🌿", poem: "No necesitas adornos\npara verte espectacular;\ntu risa borra trastornos\ny es lo más especial." },
+      { text: "Brindo por tu vida 🍾", poem: "Por tus quince que empiezan,\npor lo lindo que eres tú;\npor las cosas que comienzan\ny llenan de luz." },
+      { text: "Nunca pierdas tu magia ⚡", poem: "Sigue siendo así de dulce,\ntan auténtica y tan tú;\nque el cariño siempre pulse\ncon esa luz." },
+      { text: "Hasta en días grises 🌧️", poem: "Si algún día llueve afuera,\ntú sabes traer el sol;\nme gusta tu manera\nde dar calor." },
+      { text: "Página nueva 🎞️", poem: "Hoy empieza otra hoja\nen tu historia tan bonita;\nque la alegría no afloja\ny el bien se queda cerquita." },
+      { text: "Estrella cerquita 🌟", poem: "Brillas sin hacer ruido,\ncon una ternura fina;\nme encanta haberte tenido\nen esta esquina." },
+      { text: "Siempre con rumbo 🧭", poem: "Que nunca te falte guía\nni gente que te quiera;\nque te alcance la alegría\nla vida entera." },
+      { text: "Te escucharía siempre 🗣️", poem: "Podría quedarme un rato más\noyendo tus historias;\nqué lindo lugar ocupas\nen mis memorias." },
+      { text: "Cariño que se queda 💛", poem: "Sin exagerar ni mentir,\nte quiero con el corazón;\nme encanta compartir\nesta linda ilusión." },
+      { text: "Respira y disfruta 🧘‍♀️", poem: "Hoy te toca solo gozar,\nsin prisas ni pendientes;\nqué lindo es mirar\ntus días tanrientes." },
+      { text: "Tu risa me salva 😄", poem: "Un chiste tuyo me cambia\nel día por completo;\nqué lindo que me acompañes\ncon ese afecto." },
+      { text: "Deseos en el aire 💫", poem: "Que cada estrella que veas\nte traiga algo bonito;\nque cumplas lo que deseas\npoco a poquito." },
+      { text: "Comienzo hermoso 🎈", poem: "Quince años es apenas\nel inicio de algo grande;\nque se vayan las penas\ny tu luz se expanda." },
+      { text: "Bien rodeada 🫂", poem: "Que te abracen siempre\nlos que te quieren bien;\nuna gente diferente\nque te sume al cien." },
+      { text: "Luz de verdad ✨", poem: "Sigue siendo así de linda,\ncon ese humor tan tuyo;\nme encanta tu vida\ny me da orgullo." },
+      { text: "Cierre de ensueño 👑", poem: "Que este cumpleaños quede\nen tu memoria guardado;\nque todo lo que pueda\nte tenga enamorado... de vivir." },
+      { text: "Vas a llegar lejos 🛤️", poem: "No hay meta que te quede grande\ncon esa fuerza que tienes;\nque el bien siempre se agrande\nen tus sienes." },
+      { text: "Gracias por existir 🎂", poem: "Por tu risa, por tu charla,\npor este día tan tuyo;\nme encanta acompañarla\ncon mucho orgullo." },
+      { text: "Mariangel, te quiero 🎉", poem: "Cien luces en pantalla\npara alguien muy especial;\nque tu risa nunca calla\ny te siga yendo genial." }
     ];
 
     const flowerIcons = ["🎂", "🎈", "✨", "👑", "🎀", "🎉", "💫"];
@@ -1054,3 +754,4 @@ y te siga yendo genial." }
   </script>
 </body>
 </html>
+ 
