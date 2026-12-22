@@ -2,54 +2,1055 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-      <title>PARA MARIANGEL ❤</title>
-        <style>
-            @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Montserrat:wght@300;500;700&display=swap');
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Mari ✨🎂</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Montserrat:wght@300;500;700&display=swap');
 
-                * {
-                      margin: 0;
-                            padding: 0;
-                                  box-sizing: border-box;
-                                      }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-                                          body {
-                                                width: 100vw;
-                                                      height: 100vh;
-                                                            overflow: hidden;
-                                                                  background: radial-gradient(circle at center, #241038 0%, #11071e 60%, #05020b 100%);
-                                                                        font-family: 'Montserrat', sans-serif;
-                                                                              color: #fff;
-                                                                                    touch-action: none;
-                                                                                          user-select: none;
-                                                                                                -webkit-user-select: none;
-                                                                                                    }
+    body {
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      background: radial-gradient(circle at center, #241038 0%, #11071e 60%, #05020b 100%);
+      font-family: 'Montserrat', sans-serif;
+      color: #fff;
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+    }
 
-                                                                                                        #welcome-screen {
-                                                                                                              position: fixed;
-                                                                                                                    top: 0;
-                                                                                                                          left: 0;
-                                                                                                                                width: 100vw;
-                                                                                                                                      height: 100vh;
-                                                                                                                                            background: radial-gradient(circle at center, #39144b 0%, #120620 100%);
-                                                                                                                                                  z-index: 1000;
-                                                                                                                                                        display: flex;
-                                                                                                                                                              flex-direction: column;
-                                                                                                                                                                    justify-content: center;
-                                                                                                                                                                          align-items: center;
-                                                                                                                                                                                text-align: center;
-                                                                                                                                                                                      padding: 20px;
-                                                                                                                                                                                            transition: opacity 1s ease, visibility 1s ease;
-                                                                                                                                                                                                }
+    #welcome-screen {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: radial-gradient(circle at center, #39144b 0%, #120620 100%);
+      z-index: 1000;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      transition: opacity 1s ease, visibility 1s ease;
+    }
 
-                                                                                                                                                                                                    #welcome-screen.hidden {
-                                                                                                                                                                                                          opacity: 0;
-                                                                                                                                                                                                                visibility: hidden;
-                                                                                                                                                                                                                      pointer-events: none;
-                                                                                                                                                                                                                          }
+    #welcome-screen.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
 
-                                                                                                                                                                                                                              .welcome-title {
-                                                                                                                                                                                                                                    font-family: 'Caveat', cursive;
-                                                                                                                                                                                                                                          font-size: 3.3rem;
-                                                                                                                                                                                                                                                color: #ffe066;
-                                                                                                                                                                                                                                                      text-shadow: 0 0 22px rgba(255, 224, 102, 0.65);
+    .welcome-title {
+      font-family: 'Caveat', cursive;
+      font-size: 3.3rem;
+      color: #ffe066;
+      text-shadow: 0 0 22px rgba(255, 224, 102, 0.65);
+      margin-bottom: 28px;
+      line-height: 1.2;
+    }
+
+    .btn-start {
+      background: linear-gradient(135deg, #ffe066, #ff9f1c);
+      color: #160d1f;
+      border: none;
+      padding: 18px 40px;
+      font-size: 1.2rem;
+      font-weight: 700;
+      border-radius: 50px;
+      cursor: pointer;
+      box-shadow: 0 0 30px rgba(255, 200, 60, 0.8);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .btn-start:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 45px rgba(255, 215, 90, 1);
+    }
+
+    #canvas-container {
+      width: 100vw;
+      height: 100vh;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 1;
+    }
+
+    .btn-letter {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 20;
+      background: linear-gradient(135deg, #ffe066, #ff9f1c);
+      color: #160d1f;
+      border: none;
+      padding: 14px 32px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      border-radius: 30px;
+      cursor: pointer;
+      box-shadow: 0 0 25px rgba(255, 200, 60, 0.6);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-letter:hover {
+      transform: translateX(-50%) translateY(-3px) scale(1.05);
+      box-shadow: 0 0 35px rgba(255, 215, 90, 0.9);
+    }
+
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(5, 3, 12, 0.85);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 100;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+
+    .modal-overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .letter-card {
+      background: linear-gradient(145deg, #fffdf4, #ffeab8);
+      color: #2c2108;
+      padding: 35px 30px;
+      border-radius: 22px;
+      width: 90%;
+      max-width: 460px;
+      text-align: center;
+      box-shadow: 0 0 50px rgba(255, 210, 80, 0.7);
+      transform: translateY(20px) scale(0.95);
+      transition: transform 0.3s ease;
+      border: 2px solid #ffbe3b;
+    }
+
+    .modal-overlay.active .letter-card {
+      transform: translateY(0) scale(1);
+    }
+
+    .letter-card h2 {
+      font-family: 'Caveat', cursive;
+      font-size: 2.9rem;
+      color: #c97a00;
+      margin-bottom: 12px;
+    }
+
+    .letter-card p {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #4d3c11;
+      margin-bottom: 20px;
+    }
+
+    .letter-card .poem-text {
+      font-family: 'Caveat', cursive;
+      font-size: 1.65rem;
+      line-height: 1.45;
+      color: #855200;
+      white-space: pre-line;
+      margin-bottom: 20px;
+    }
+
+    .letter-card .highlight {
+      font-weight: 700;
+      color: #a86500;
+    }
+
+    .btn-close {
+      background: #c97a00;
+      color: #fff;
+      border: none;
+      padding: 10px 26px;
+      border-radius: 20px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .btn-close:hover {
+      background: #a86500;
+    }
+
+    .sparkle {
+      position: absolute;
+      pointer-events: none;
+      font-size: 1.5rem;
+      animation: fadeSparkle 1s forwards ease-out;
+      z-index: 50;
+    }
+
+    @keyframes fadeSparkle {
+      0% { opacity: 1; transform: translate(0, 0) scale(0.5) rotate(0deg); }
+      100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(1.5) rotate(180deg); }
+    }
+  </style>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+  <!-- Música de fondo -->
+  <audio id="bg-music" src="Carnaval_129 kbps.m4a" loop preload="auto"></audio>
+
+  <div id="welcome-screen">
+    <h1 class="welcome-title">Feliz cumpleaños, Mari 🎂✨</h1>
+    <button class="btn-start" onclick="startExperience()">Abrir tu noche de XV 🎉</button>
+  </div>
+
+  <div id="canvas-container"></div>
+
+  <button class="btn-letter" onclick="openLetter()">Leer nota para ti 💌</button>
+
+  <div class="modal-overlay" id="letterModal">
+    <div class="letter-card">
+      <h2>Para ti, Mariangel 👑</h2>
+      <p>
+        Hoy celebramos tus 15, pero este cielo es por lo que me haces sentir cada día:
+        tu risa me alegra el alma, tu forma de ser me enamora en silencio y me encanta quererte.
+      </p>
+      <p class="highlight">
+        Que este nuevo año te cuide tanto como tú sabes iluminar mi vida. ✨🎈
+      </p>
+      <button class="btn-close" onclick="closeModal('letterModal')">Seguir girando ✨</button>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="poemModal">
+    <div class="letter-card">
+      <h2 id="poemTitle">Un verso para ti 🎂</h2>
+      <div class="poem-text" id="poemContent"></div>
+      <button class="btn-close" onclick="closeModal('poemModal')">Guardar este rato 🎉</button>
+    </div>
+  </div>
+
+  <script>
+    const itemsData = [
+      { text: "Me alegras el día ☀️", poem: "Basta ver tu sonrisa
+para que se me quite el cansancio;
+tú eres esa brisa bonita
+que siempre le da luz a mi espacio." },
+      { text: "Qué lindo quererte ✨", poem: "No me cuesta nada pensar en ti,
+al contrario, me llena el pecho;
+qué suerte tan grande sentir
+este cariño tan limpio y bien hecho." },
+      { text: "Tu luz me encanta 👑", poem: "No tienes que hacer nada raro
+para robarme la atención;
+tu forma de ser, tan clara,
+ya me conquista el corazón." },
+      { text: "Momentos contigo 🎈", poem: "Hasta una charla sin plan
+se vuelve mi parte favorita;
+contigo el tiempo se va
+como una canción bien bonita." },
+      { text: "Cariño de verdad 💫", poem: "Te quiero con calma y con ganas,
+sin fingir ni medir el momento;
+tú eres de esas cosas sanas
+que se quedan en mi pensamiento." },
+      { text: "Tu forma de ser 🎀", poem: "Me gusta cómo hablas, cómo miras,
+y esa dulzura que no se apaga;
+cada vez que tú respiras
+mi cariño se multiplica." },
+      { text: "Brillas sin querer 🌟", poem: "Hay estrellas que alumbran lejos
+y otras que abrazan al pasar;
+tú eres de esos reflejos
+que dan ganas de cuidar." },
+      { text: "Por ti, Mariangel 🥂", poem: "Hoy celebro tus quince años,
+pero también lo que eres por dentro;
+quiero desearte mil sueños
+y estar cerca en tu buen momento." },
+      { text: "Mirada que atrapa 👀", poem: "Cuando me miras de lado
+se me olvida lo que iba a decir;
+me gusta tanto estar a tu lado
+que solo me provoca sonreír." },
+      { text: "Siempre a tu favor 🧭", poem: "Si algún día dudas del camino,
+recuerda que aquí hay quien te apoya;
+te quiero ver bien, mi destino
+te quiere ver hecha una joya." },
+      { text: "Tu risa me cura 😄", poem: "Tu risa es como un abrazo
+que llega justo cuando hace falta;
+me saca de cualquier paso
+y me deja el ánimo en alto." },
+      { text: "Un deseo por ti 🌠", poem: "Si hoy pides algo al soplar,
+que sea todo lo que te haga bien;
+yo siempre voy a desear
+verte brillar al cien." },
+      { text: "Qué bien te ves 💃", poem: "Los quince te quedan preciosos,
+pero más lindo es tu corazón;
+tus gestos son tan hermosos
+que me dejan sin razón." },
+      { text: "Te pienso bonito 🎉", poem: "A veces me acuerdo de ti
+y me sale una sonrisa tonta;
+qué lindo es tenerte aquí
+en esta historia que me monta." },
+      { text: "Chispa que enamora ⚡", poem: "Tienes un toque especial
+que hace todo más divertido;
+me encanta lo natural
+que se siente estar contigo." },
+      { text: "Recuerdo dorado 🪙", poem: "Guardo cada detalle tuyo
+como un tesoro bien escondido;
+me da un bonito orgullo
+verte siempre a mi lado." },
+      { text: "Flor de mi jardín 🌸", poem: "Entre tantas cosas que pasan,
+tú eres la que más me importa;
+las horas contigo abrazan
+y la tristeza se acorta." },
+      { text: "Amor del bueno 💛", poem: "Te quiero sin apuro y sin ruido,
+con un cariño que no se cansa;
+contigo me siento querido
+y me sobra la esperanza." },
+      { text: "Empieza lo mejor 📖", poem: "Este nuevo año es tu lienzo,
+píntalo de risa y de paz;
+que yo aquí te acompaño y pienso
+que vas a llegar muy atrás... digo, más." },
+      { text: "Mi órbita favorita 🎶", poem: "Si este cielo gira por alguien,
+sin duda es por ti, Mariangel;
+me encanta cómo se sale
+lo lindo que eres en mi piel." },
+      { text: "Hablar contigo 💬", poem: "Podría quedarme horas oyendo
+todo lo que quieres contar;
+cada palabra que voy viendo
+me hace quererte más." },
+      { text: "Tarde tranquila ☕", poem: "Me gusta la paz que me das
+cuando el día viene pesado;
+qué bien que existas y estés
+tan cerquita de mi lado." },
+      { text: "Tus ocurrencias 😜", poem: "Tus bromas me desarman siempre,
+me hacen reír sin aviso;
+me encanta tenerte presente
+como mi mejor permiso." },
+      { text: "Sincera y dulce 🤝", poem: "Me gusta lo real que eres,
+sin máscaras ni complicaciones;
+por eso te quiero y crees
+en mis mejores intenciones." },
+      { text: "Sol de mi mañana ☀️", poem: "Ojalá tus días tengan siempre
+un rayo de sol que te abrace;
+que te traten tiernamente
+y nada te amenace." },
+      { text: "Hecho con cariño 🎁", poem: "Armé este espacio pensando en ti,
+porque te mereces algo distinto;
+quiero que sepas que aquí
+te tengo en mi mejor instinto." },
+      { text: "Paso a paso 👟", poem: "Vas creciendo tan bonito
+que da gusto verte avanzar;
+me alegra cada poquito
+que logras alcanzar." },
+      { text: "Nuestra canción 🎧", poem: "Hay melodías que me recuerdan
+tu risa y tu forma de hablar;
+son cositas que se quedan
+para nunca olvidar." },
+      { text: "Paz a tu lado 🕊️", poem: "Contigo todo se acomoda,
+como si el mundo hiciera pausa;
+me encanta esta moda
+de quererte sin más causa." },
+      { text: "Foto en mi mente 📸", poem: "Me quedo con tus gestos lindos,
+esos que haces sin darte cuenta;
+me hacen los días más lindos
+y el alma más contenta." },
+      { text: "Lista y encantadora 🧠", poem: "Me gusta cómo piensas y sientes,
+tienes cabeza y tienes alma;
+por eso eres tan diferente
+y me regalas tanta calma." },
+      { text: "Risa contagiosa 😂", poem: "Cuando te ríes de verdad
+me contagias la alegría;
+qué linda complicidad
+me das cada día." },
+      { text: "Siempre me sumas 💡", poem: "Sin intentarlo me enseñas
+a mirar las cosas mejor;
+qué bonito que me des
+tanto cariño y color." },
+      { text: "Noche mágica 🌃", poem: "Que esta noche te guarde
+las risas más sinceras;
+que nunca se haga tarde
+para lo que esperas." },
+      { text: "Qué suerte encontrarte 🍀", poem: "De todas las vueltas que da la vida,
+cruzarte fue un buen regalo;
+no hay forma de que lo olvide,
+me encanta este espacio." },
+      { text: "Latido bonito 💓", poem: "Me gusta el cariño que siento
+cuando pienso en tu nombre;
+es un lindo sentimiento
+que me hace ser mejor hombre." },
+      { text: "Me gusta verte bien 🍬", poem: "Saber que estás tranquila y feliz
+es de lo que más me alegra;
+que la vida te sonría
+y el bien siempre te siga." },
+      { text: "Cielo despejado 🌤️", poem: "Que se vayan las preocupaciones
+y solo te quede lo bueno;
+que te lleguen bendiciones
+y un cielo bien sereno." },
+      { text: "Aire fresco 🍃", poem: "Saludar tu nombre me cambia
+el ánimo en un segundo;
+tu cariño me acompaña
+como lo mejor del mundo." },
+      { text: "Abrigo suave ☕", poem: "Hay personas que se sienten
+como un café bien calientito;
+así me siento presente
+cuando te tengo un poquito." },
+      { text: "Risas que quedan 🎈", poem: "Que nunca te falten motivos
+para reír hasta que duela;
+que tus sueños sigan vivos
+y tu luz siempre vuele." },
+      { text: "Fuerte y tierna 💪", poem: "Me encanta esa mezcla tuya
+de dulzura y valentía;
+qué lindo ver que eres suya,
+que eres pura poesía." },
+      { text: "Trato de oro 👋", poem: "Tratas tan lindo a la gente
+que es imposible no quererte;
+yo te llevo en la mente
+con un cariño fuerte." },
+      { text: "Nuestro secreto 🤫", poem: "A veces me guardo lo mucho
+que me gusta cómo eres;
+pero hoy sí te lo escucho
+decir: vales y quieres." },
+      { text: "Atardecer dorado 🌇", poem: "Me gusta el brillo de tu tarde
+cuando todo está en calma;
+que nada nunca te guarde
+una sombra en el alma." },
+      { text: "Buen camino 🗺️", poem: "Que cada paso que des
+te acerque a tus metas;
+que siempre tengas después
+las respuestas completas." },
+      { text: "Paciencia linda ⏳", poem: "Sabes esperar lo que vale
+y eso habla muy bien de ti;
+qué lindo ver que te sale
+tan bonito ser así." },
+      { text: "Ganas de volar 🔥", poem: "Que estos quince te den alas
+para cumplir lo que sueñas;
+que la vida te regale
+cosas lindas y buenas." },
+      { text: "Todo es mejor contigo 😎", poem: "Los planes simples se vuelven
+especiales si estás tú;
+los días grises se envuelven
+en tu luz." },
+      { text: "Tu voz me calma 🎙️", poem: "Escucharte me da descanso,
+me baja el ruido de adentro;
+me gusta este remanso
+de tenerte en mi centro." },
+      { text: "Abrazo pendiente 🫂", poem: "De esos abrazos largos
+que dicen todo sin hablar;
+que borran los amargos
+y invitan a quedarse." },
+      { text: "Detalles que guardo 📝", poem: "Me acuerdo de cosas pequeñas
+que dijiste algún día;
+y todavía me llenan
+de ternura y alegría." },
+      { text: "Puertas abiertas 🛤️", poem: "Que se abran las oportunidades
+que mereces de verdad;
+que crezcan tus bondades
+y tu felicidad." },
+      { text: "Ánimo bonito 🌈", poem: "Incluso en días cansados
+tienes un encanto único;
+me gusta estar a tu lado
+con este cariño público." },
+      { text: "Cine y risas 🎬", poem: "Me encanta imaginar
+charlas largas y películas;
+contigo da ganas de estar
+en las cosas más lindas." },
+      { text: "Sorpresas buenas 🎊", poem: "Que este año te sorprenda
+con noticias que te alegren;
+que cada cosa que emprendas
+te dé lo que esperen." },
+      { text: "Mirada sincera 👁️", poem: "Se nota lo transparente
+que es tu corazón;
+por eso te quiero siempre
+con tanta ilusión." },
+      { text: "Dulce descanso 🌙", poem: "Que hoy duermas tranquila,
+con el alma bien contenta;
+que tu vida siga
+tan linda y atenta." },
+      { text: "Huella bonita 🦋", poem: "Dejas marcas tan suaves
+que da gusto recordarte;
+con esa dulzura que sabes
+regalar en cada parte." },
+      { text: "Música y cariño 🎸", poem: "Si pudiera ponerle ritmo
+a lo que me haces sentir,
+sería un verso mismo
+que me hace sonreír." },
+      { text: "Te mereces todo 🎀", poem: "Que te cuiden, que te escuchen,
+que te valoren de verdad;
+que las cosas que busques
+te den felicidad." },
+      { text: "Un mensaje tuyo 🔊", poem: "Basta un hola en la pantalla
+para cambiarme la tarde;
+qué linda es esa batalla
+de querer cuidarte." },
+      { text: "Fiesta en el alma 🎇", poem: "Hoy hay motivos de sobra
+para celebrarte a ti;
+ningún cariño sobra
+cuando te tengo aquí." },
+      { text: "Te llevo presente 🧩", poem: "Ojalá este detalle te recuerde
+lo mucho que me importas;
+que el cariño no se pierda
+ni en las distancias cortas." },
+      { text: "Dulce como tú 🍰", poem: "Que nunca te falte un detalle
+que te saque una sonrisa;
+que nada te calle
+ni te quite la brisa." },
+      { text: "Quince que brillan ⭐", poem: "Entras a los quince con gracia,
+con luz y con ternura;
+me encanta esa eficacia
+de tener tanta dulzura." },
+      { text: "Qué bien coincidimos 🥂", poem: "Qué bonito cuando el tiempo
+nos deja compartir;
+me gusta este momento
+que me hace feliz." },
+      { text: "Luz en mi celular 📱", poem: "Cuando aparece tu nombre
+se me alegra el ratito;
+qué lindo que me asombre
+tu cariño tan bonito." },
+      { text: "Libre y feliz 🕊️", poem: "Que nada te apague las ganas
+de soñar en grande;
+que te abracen las mañanas
+con un bien que se agrande." },
+      { text: "Siempre para ti 🛡️", poem: "Si algún día necesitas
+un apoyo de verdad,
+aquí tienes mis manitas
+y mi buena voluntad." },
+      { text: "Risas sin fin 🎮", poem: "Hasta jugando o peleando
+le pones tanta gracia;
+que yo sigo mirando
+tu linda eficacia." },
+      { text: "Luz que no se va 🕯️", poem: "No es un brillo pasajero,
+es un cariño constante;
+me gusta lo verdadero
+de cada instante." },
+      { text: "Año con impulso 🚀", poem: "Este año viene cargado
+de cosas buenas para ti;
+me encanta ver a tu lado
+tanto por vivir." },
+      { text: "Tu historia es linda 📚", poem: "Vas escribiendo capítulos
+llenos de aprendizaje;
+con tus propios títulos
+y un gran coraje." },
+      { text: "Caminar contigo 🚶‍♀️", poem: "Ir a tu lado haría
+que cualquier tramo sea corto;
+qué lindo sería
+compartir un poco más." },
+      { text: "Me llegas al alma ✨", poem: "Tienes algo muy tuyo
+que me toca por dentro;
+me da un bonito orgullo
+quererte en mi centro." },
+      { text: "Pide con fe 🕯️", poem: "Pide salud, risas y amor,
+y todo lo que te haga bien;
+que Dios te dé lo mejor
+hoy y también." },
+      { text: "Reírnos juntos 🤝", poem: "Lo mejor de un buen chiste
+es compartirlo contigo;
+qué lindo que exististe
+para ser mi abrigo." },
+      { text: "Noches suaves 🌙", poem: "Que descanses muy bonito,
+que los sueños te acompañen;
+que te cuide un angelito
+y los miedos no te dañen." },
+      { text: "Todo vuelve bien 🌾", poem: "Lo bueno que das al mundo
+te regresa multiplicado;
+me alegra en cada segundo
+ver lo bien que has llegado." },
+      { text: "Antojos lindos 🍦", poem: "Que nunca te falte un dulce
+ni un plan que te encante;
+que la vida te impulse
+hacia adelante." },
+      { text: "Hermosa al natural 🌿", poem: "No necesitas adornos
+para verte espectacular;
+tu risa borra trastornos
+y es lo más especial." },
+      { text: "Brindo por tu vida 🍾", poem: "Por tus quince que empiezan,
+por lo lindo que eres tú;
+por las cosas que comienzan
+y llenan de luz." },
+      { text: "Nunca pierdas tu magia ⚡", poem: "Sigue siendo así de dulce,
+tan auténtica y tan tú;
+que el cariño siempre pulse
+con esa luz." },
+      { text: "Hasta en días grises 🌧️", poem: "Si algún día llueve afuera,
+tú sabes traer el sol;
+me gusta tu manera
+de dar calor." },
+      { text: "Página nueva 🎞️", poem: "Hoy empieza otra hoja
+en tu historia tan bonita;
+que la alegría no afloja
+y el bien se queda cerquita." },
+      { text: "Estrella cerquita 🌟", poem: "Brillas sin hacer ruido,
+con una ternura fina;
+me encanta haberte tenido
+en esta esquina." },
+      { text: "Siempre con rumbo 🧭", poem: "Que nunca te falte guía
+ni gente que te quiera;
+que te alcance la alegría
+la vida entera." },
+      { text: "Te escucharía siempre 🗣️", poem: "Podría quedarme un rato más
+oyendo tus historias;
+qué lindo lugar ocupas
+en mis memorias." },
+      { text: "Cariño que se queda 💛", poem: "Sin exagerar ni mentir,
+te quiero con el corazón;
+me encanta compartir
+esta linda ilusión." },
+      { text: "Respira y disfruta 🧘‍♀️", poem: "Hoy te toca solo gozar,
+sin prisas ni pendientes;
+qué lindo es mirar
+tus días tanrientes." },
+      { text: "Tu risa me salva 😄", poem: "Un chiste tuyo me cambia
+el día por completo;
+qué lindo que me acompañes
+con ese afecto." },
+      { text: "Deseos en el aire 💫", poem: "Que cada estrella que veas
+te traiga algo bonito;
+que cumplas lo que deseas
+poco a poquito." },
+      { text: "Comienzo hermoso 🎈", poem: "Quince años es apenas
+el inicio de algo grande;
+que se vayan las penas
+y tu luz se expanda." },
+      { text: "Bien rodeada 🫂", poem: "Que te abracen siempre
+los que te quieren bien;
+una gente diferente
+que te sume al cien." },
+      { text: "Luz de verdad ✨", poem: "Sigue siendo así de linda,
+con ese humor tan tuyo;
+me encanta tu vida
+y me da orgullo." },
+      { text: "Cierre de ensueño 👑", poem: "Que este cumpleaños quede
+en tu memoria guardado;
+que todo lo que pueda
+te tenga enamorado... de vivir." },
+      { text: "Vas a llegar lejos 🛤️", poem: "No hay meta que te quede grande
+con esa fuerza que tienes;
+que el bien siempre se agrande
+en tus sienes." },
+      { text: "Gracias por existir 🎂", poem: "Por tu risa, por tu charla,
+por este día tan tuyo;
+me encanta acompañarla
+con mucho orgullo." },
+      { text: "Mariangel, te quiero 🎉", poem: "Cien luces en pantalla
+para alguien muy especial;
+que tu risa nunca calla
+y te siga yendo genial." }
+    ];
+
+    const flowerIcons = ["🎂", "🎈", "✨", "👑", "🎀", "🎉", "💫"];
+
+    let scene, camera, renderer;
+    let systemGroup, coreHeartMesh;
+    const orbitingPlanets = [];
+    const interactiveObjects = [];
+    const raycaster = new THREE.Raycaster();
+    const mouse = new THREE.Vector2();
+
+    let isDragging = false;
+    let previousTouchPos = { x: 0, y: 0 };
+    let dragDistance = 0;
+    let pointerDownPos = { x: 0, y: 0 };
+
+    let initialPinchDistance = null;
+    let targetCameraDistance = 55;
+
+    function startExperience() {
+      document.getElementById('welcome-screen').classList.add('hidden');
+      const audio = document.getElementById('bg-music');
+      if (audio) {
+        audio.play().catch(error => console.log("Audio play error: ", error));
+      }
+    }
+
+    function init() {
+      const container = document.getElementById('canvas-container');
+
+      scene = new THREE.Scene();
+
+      camera = new THREE.PerspectiveCamera(55, window.innerWidth / window.innerHeight, 0.1, 2000);
+      camera.position.set(0, 22, targetCameraDistance);
+      camera.lookAt(0, 0, 0);
+
+      renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "high-performance" });
+      renderer.setSize(window.innerWidth, window.innerHeight);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+      container.appendChild(renderer.domElement);
+
+      const ambientLight = new THREE.AmbientLight(0xffffff, 1.2);
+      scene.add(ambientLight);
+
+      const centerLight = new THREE.PointLight(0xff4d8d, 3, 120);
+      centerLight.position.set(0, 0, 0);
+      scene.add(centerLight);
+
+      createDeepSpaceGalaxy();
+
+      systemGroup = new THREE.Group();
+      systemGroup.rotation.x = 0.35;
+      scene.add(systemGroup);
+
+      createCoreHeart();
+      createSolarSystem();
+
+      const dom = renderer.domElement;
+      dom.addEventListener('pointerdown', onPointerDown);
+      dom.addEventListener('pointermove', onPointerMove);
+      dom.addEventListener('pointerup', onPointerUp);
+      dom.addEventListener('pointercancel', onPointerUp);
+
+      dom.addEventListener('touchstart', onTouchStart, { passive: false });
+      dom.addEventListener('touchmove', onTouchMove, { passive: false });
+      dom.addEventListener('touchend', onTouchEnd);
+
+      window.addEventListener('wheel', onWheel, { passive: false });
+      window.addEventListener('resize', onWindowResize);
+    }
+
+    function createDeepSpaceGalaxy() {
+      const starCount = 900;
+      const starGeo = new THREE.BufferGeometry();
+      const starPos = new Float32Array(starCount * 3);
+
+      for (let i = 0; i < starCount * 3; i += 3) {
+        starPos[i] = (Math.random() - 0.5) * 800;
+        starPos[i + 1] = (Math.random() - 0.5) * 800;
+        starPos[i + 2] = -150 - Math.random() * 400;
+      }
+
+      starGeo.setAttribute('position', new THREE.BufferAttribute(starPos, 3));
+      const starMat = new THREE.PointsMaterial({
+        color: 0xfff6d6,
+        size: 1.25,
+        transparent: true,
+        opacity: 0.7,
+        depthTest: false
+      });
+      const stars = new THREE.Points(starGeo, starMat);
+      stars.renderOrder = -2;
+      scene.add(stars);
+
+      const auroraCount = 500;
+      const auroraGeo = new THREE.BufferGeometry();
+      const auroraPos = new Float32Array(auroraCount * 3);
+      const auroraColors = new Float32Array(auroraCount * 3);
+
+      const palette = [
+        new THREE.Color(0xff5ca8),
+        new THREE.Color(0xffe066),
+        new THREE.Color(0xb565ff)
+      ];
+
+      for (let i = 0; i < auroraCount; i++) {
+        const radius = Math.random() * 180 + 90;
+        const angle = Math.random() * Math.PI * 2;
+        const y = (Math.random() - 0.5) * 60;
+
+        auroraPos[i * 3] = radius * Math.cos(angle);
+        auroraPos[i * 3 + 1] = y;
+        auroraPos[i * 3 + 2] = -100 + radius * Math.sin(angle);
+
+        const color = palette[Math.floor(Math.random() * palette.length)];
+        auroraColors[i * 3] = color.r;
+        auroraColors[i * 3 + 1] = color.g;
+        auroraColors[i * 3 + 2] = color.b;
+      }
+
+      auroraGeo.setAttribute('position', new THREE.BufferAttribute(auroraPos, 3));
+      auroraGeo.setAttribute('color', new THREE.BufferAttribute(auroraColors, 3));
+
+      const auroraMat = new THREE.PointsMaterial({
+        size: 3.5,
+        vertexColors: true,
+        transparent: true,
+        opacity: 0.32,
+        blending: THREE.AdditiveBlending,
+        depthTest: false
+      });
+
+      const auroraField = new THREE.Points(auroraGeo, auroraMat);
+      auroraField.renderOrder = -1;
+      scene.add(auroraField);
+    }
+
+    function createCoreHeart() {
+      const heartShape = new THREE.Shape();
+      const x = 0, y = 0;
+      heartShape.moveTo(x + 0.25, y + 0.25);
+      heartShape.bezierCurveTo(x + 0.25, y + 0.25, x + 0.2, y, x, y);
+      heartShape.bezierCurveTo(x - 0.3, y, x - 0.3, y + 0.35, x - 0.3, y + 0.35);
+      heartShape.bezierCurveTo(x - 0.3, y + 0.55, x - 0.1, y + 0.77, x + 0.25, y + 0.95);
+      heartShape.bezierCurveTo(x + 0.6, y + 0.77, x + 0.8, y + 0.55, x + 0.8, y + 0.35);
+      heartShape.bezierCurveTo(x + 0.8, y + 0.35, x + 0.8, y, x + 0.5, y);
+      heartShape.bezierCurveTo(x + 0.35, y, x + 0.25, y + 0.25, x + 0.25, y + 0.25);
+
+      const extrudeSettings = { depth: 0.4, bevelEnabled: true, bevelSegments: 5, steps: 1, bevelSize: 0.15, bevelThickness: 0.15 };
+      const geometry = new THREE.ExtrudeGeometry(heartShape, extrudeSettings);
+      geometry.center();
+
+      const material = new THREE.MeshPhongMaterial({
+        color: 0xffc83d,
+        emissive: 0x995200,
+        shininess: 140,
+        specular: 0xfff0b3
+      });
+
+      coreHeartMesh = new THREE.Mesh(geometry, material);
+      coreHeartMesh.scale.set(4.5, 4.5, 4.5);
+      coreHeartMesh.rotation.x = Math.PI;
+      coreHeartMesh.position.set(0, 0, 0);
+      coreHeartMesh.userData = { isHeart: true };
+
+      const glowCanvas = document.createElement('canvas');
+      glowCanvas.width = 128;
+      glowCanvas.height = 128;
+      const gCtx = glowCanvas.getContext('2d');
+
+      const gradient = gCtx.createRadialGradient(64, 64, 0, 64, 64, 64);
+      gradient.addColorStop(0, 'rgba(255, 210, 70, 0.85)');
+      gradient.addColorStop(0.35, 'rgba(255, 130, 180, 0.38)');
+      gradient.addColorStop(0.7, 'rgba(255, 220, 140, 0.1)');
+      gradient.addColorStop(1, 'rgba(255, 255, 255, 0)');
+
+      gCtx.fillStyle = gradient;
+      gCtx.fillRect(0, 0, 128, 128);
+
+      const glowTexture = new THREE.CanvasTexture(glowCanvas);
+      const glowMaterial = new THREE.SpriteMaterial({
+        map: glowTexture,
+        transparent: true,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false
+      });
+
+      const glowSprite = new THREE.Sprite(glowMaterial);
+      glowSprite.scale.set(16, 16, 1);
+      coreHeartMesh.add(glowSprite);
+
+      systemGroup.add(coreHeartMesh);
+      interactiveObjects.push(coreHeartMesh);
+    }
+
+    function createSolarSystem() {
+      const numOrbits = 14;
+      const itemsPerOrbit = Math.ceil(itemsData.length / numOrbits);
+      let itemIndex = 0;
+
+      for (let o = 0; o < numOrbits; o++) {
+        const radius = 8 + o * 3.6;
+        const speed = (0.00035 + (numOrbits - o) * 0.00008) * (o % 2 === 0 ? 1 : -1);
+        const count = (o === numOrbits - 1) ? itemsData.length - itemIndex : itemsPerOrbit;
+
+        for (let i = 0; i < count; i++) {
+          if (itemIndex >= itemsData.length) break;
+
+          const data = itemsData[itemIndex];
+          const angle = (i / count) * Math.PI * 2 + (o * 0.55);
+          const icon = flowerIcons[itemIndex % flowerIcons.length];
+
+          const canvas = document.createElement('canvas');
+          canvas.width = 340;
+          canvas.height = 120;
+          const ctx = canvas.getContext('2d');
+
+          const bgGlow = ctx.createRadialGradient(170, 60, 0, 170, 60, 130);
+          bgGlow.addColorStop(0, 'rgba(255, 244, 200, 0.5)');
+          bgGlow.addColorStop(0.45, 'rgba(255, 195, 225, 0.2)');
+          bgGlow.addColorStop(1, 'rgba(255, 255, 255, 0)');
+
+          ctx.fillStyle = bgGlow;
+          ctx.beginPath();
+          ctx.arc(170, 60, 130, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.font = '36px sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillText(icon, 170, 42);
+
+          ctx.font = 'bold 19px Montserrat, sans-serif';
+          ctx.fillStyle = '#ffffff';
+          ctx.shadowColor = 'rgba(255, 224, 120, 1)';
+          ctx.shadowBlur = 14;
+          ctx.fillText(data.text, 170, 80);
+
+          const texture = new THREE.CanvasTexture(canvas);
+          const spriteMaterial = new THREE.SpriteMaterial({
+            map: texture,
+            transparent: true,
+            depthTest: true
+          });
+
+          const sprite = new THREE.Sprite(spriteMaterial);
+          sprite.scale.set(6.2, 2.3, 1);
+
+          const pivot = new THREE.Group();
+          systemGroup.add(pivot);
+
+          const heightOffset = (itemIndex % 3 - 1) * 1.8;
+          sprite.position.set(radius * Math.cos(angle), heightOffset, radius * Math.sin(angle));
+          sprite.userData = { title: data.text, poem: data.poem, isFlower: true };
+
+          pivot.add(sprite);
+          pivot.userData = { speed: speed };
+
+          orbitingPlanets.push(pivot);
+          interactiveObjects.push(sprite);
+
+          itemIndex++;
+        }
+      }
+    }
+
+    function onPointerDown(event) {
+      if (event.pointerType === 'touch' && !event.isPrimary) return;
+      isDragging = true;
+      dragDistance = 0;
+      pointerDownPos = { x: event.clientX, y: event.clientY };
+      previousTouchPos = { x: event.clientX, y: event.clientY };
+    }
+
+    function onPointerMove(event) {
+      if (!isDragging) return;
+
+      const deltaX = event.clientX - previousTouchPos.x;
+      const deltaY = event.clientY - previousTouchPos.y;
+
+      dragDistance += Math.hypot(event.clientX - pointerDownPos.x, event.clientY - pointerDownPos.y);
+
+      systemGroup.rotation.y += deltaX * 0.004;
+      systemGroup.rotation.x += deltaY * 0.002;
+      systemGroup.rotation.x = Math.max(0.05, Math.min(Math.PI / 2.1, systemGroup.rotation.x));
+
+      previousTouchPos = { x: event.clientX, y: event.clientY };
+    }
+
+    function onPointerUp(event) {
+      isDragging = false;
+      if (dragDistance > 8) return;
+
+      mouse.x = (event.clientX / window.innerWidth) * 2 - 1;
+      mouse.y = -(event.clientY / window.innerHeight) * 2 + 1;
+
+      raycaster.setFromCamera(mouse, camera);
+      const intersects = raycaster.intersectObjects(interactiveObjects);
+
+      if (intersects.length > 0) {
+        const object = intersects[0].object;
+        createBurst(event.clientX, event.clientY);
+
+        if (object.userData.isHeart) {
+          openLetter();
+        } else if (object.userData.isFlower) {
+          showPoem(object.userData.title, object.userData.poem);
+        }
+      }
+    }
+
+    function onTouchStart(e) {
+      if (e.touches.length === 2) {
+        initialPinchDistance = Math.hypot(
+          e.touches[0].clientX - e.touches[1].clientX,
+          e.touches[0].clientY - e.touches[1].clientY
+        );
+      }
+    }
+
+    function onTouchMove(e) {
+      if (e.touches.length === 2 && initialPinchDistance) {
+        e.preventDefault();
+        const currentDistance = Math.hypot(
+          e.touches[0].clientX - e.touches[1].clientX,
+          e.touches[0].clientY - e.touches[1].clientY
+        );
+        const diff = initialPinchDistance - currentDistance;
+        targetCameraDistance += diff * 0.09;
+        targetCameraDistance = Math.max(20, Math.min(110, targetCameraDistance));
+        initialPinchDistance = currentDistance;
+      }
+    }
+
+    function onTouchEnd(e) {
+      if (e.touches.length < 2) {
+        initialPinchDistance = null;
+      }
+    }
+
+    function onWheel(e) {
+      e.preventDefault();
+      targetCameraDistance += e.deltaY * 0.05;
+      targetCameraDistance = Math.max(20, Math.min(110, targetCameraDistance));
+    }
+
+    let clock = new THREE.Clock();
+
+    function animate() {
+      requestAnimationFrame(animate);
+      const elapsedTime = clock.getElapsedTime();
+
+      camera.position.z += (targetCameraDistance - camera.position.z) * 0.08;
+
+      orbitingPlanets.forEach(pivot => {
+        pivot.rotation.y += pivot.userData.speed;
+      });
+
+      if (coreHeartMesh) {
+        const pulse = 4.5 + Math.sin(elapsedTime * 2.0) * 0.22;
+        coreHeartMesh.scale.set(pulse, pulse, pulse);
+      }
+
+      renderer.render(scene, camera);
+    }
+
+    function onWindowResize() {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    }
+
+    function openLetter() {
+      document.getElementById('letterModal').classList.add('active');
+    }
+
+    function showPoem(title, poem) {
+      document.getElementById('poemTitle').innerText = title;
+      document.getElementById('poemContent').innerText = poem;
+      document.getElementById('poemModal').classList.add('active');
+    }
+
+    function closeModal(modalId) {
+      document.getElementById(modalId).classList.remove('active');
+    }
+
+    function createBurst(x, y) {
+      const symbols = ["✨", "🎂", "🎈", "👑", "🎉", "🎀", "💫"];
+      for (let i = 0; i < 9; i++) {
+        const sparkle = document.createElement('div');
+        sparkle.className = 'sparkle';
+        sparkle.innerText = symbols[Math.floor(Math.random() * symbols.length)];
+        sparkle.style.left = `${x}px`;
+        sparkle.style.top = `${y}px`;
+
+        const dx = (Math.random() - 0.5) * 180;
+        const dy = (Math.random() - 0.5) * 180;
+
+        sparkle.style.setProperty('--dx', `${dx}px`);
+        sparkle.style.setProperty('--dy', `${dy}px`);
+
+        document.body.appendChild(sparkle);
+        setTimeout(() => sparkle.remove(), 1000);
+      }
+    }
+
+    init();
+    animate();
+  </script>
+</body>
+</html>
